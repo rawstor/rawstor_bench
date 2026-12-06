@@ -1,0 +1,12 @@
+{
+    "repo": "librawstor",
+    "name": "perftest-ost-4k-1-1",
+    "path": "librawstor/perftest-ost-4k-1-1",
+    "branch": "refs/heads/ref/slot-own-role",
+    "commit": "88268493032019e08a6129d5737c3f06be63c36f",
+    "date": "2026-12-06T20:15:24+00:00",
+    "data": {
+        "txt": "88268493032019e08a6129d5737c3f06be63c36f.txt",
+        "json": "88268493032019e08a6129d5737c3f06be63c36f.json"
+    }
+}
