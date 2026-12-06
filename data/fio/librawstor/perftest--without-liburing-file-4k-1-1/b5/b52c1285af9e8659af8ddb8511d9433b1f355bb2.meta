@@ -1,0 +1,12 @@
+{
+    "repo": "librawstor",
+    "name": "perftest--without-liburing-file-4k-1-1",
+    "path": "librawstor/perftest--without-liburing-file-4k-1-1",
+    "branch": "refs/heads/ref/slot-own-role",
+    "commit": "b52c1285af9e8659af8ddb8511d9433b1f355bb2",
+    "date": "2026-12-06T19:37:46+00:00",
+    "data": {
+        "txt": "b52c1285af9e8659af8ddb8511d9433b1f355bb2.txt",
+        "json": "b52c1285af9e8659af8ddb8511d9433b1f355bb2.json"
+    }
+}
