@@ -2,9 +2,9 @@
     "repo": "librawstor",
     "name": "perftest-ost-4k-2-1",
     "path": "librawstor/perftest-ost-4k-2-1",
-    "branch": "refs/heads/main",
+    "branch": "refs/heads/fix/846-close-dead-members",
     "commit": "19be90049de26330d2a9cda5ae6ad28202c12675",
-    "date": "2026-12-08T10:04:04+00:00",
+    "date": "2026-12-08T21:32:25+00:00",
     "data": {
         "txt": "19be90049de26330d2a9cda5ae6ad28202c12675.txt",
         "json": "19be90049de26330d2a9cda5ae6ad28202c12675.json"
