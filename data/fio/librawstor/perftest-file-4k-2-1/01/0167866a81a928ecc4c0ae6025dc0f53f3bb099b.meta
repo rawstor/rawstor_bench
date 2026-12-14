@@ -2,9 +2,9 @@
     "repo": "librawstor",
     "name": "perftest-file-4k-2-1",
     "path": "librawstor/perftest-file-4k-2-1",
-    "branch": "refs/heads/releases/v0.3",
+    "branch": "refs/tags/v0.3.8",
     "commit": "0167866a81a928ecc4c0ae6025dc0f53f3bb099b",
-    "date": "2026-12-14T12:39:55+00:00",
+    "date": "2026-12-14T12:45:02+00:00",
     "data": {
         "txt": "0167866a81a928ecc4c0ae6025dc0f53f3bb099b.txt",
         "json": "0167866a81a928ecc4c0ae6025dc0f53f3bb099b.json"
