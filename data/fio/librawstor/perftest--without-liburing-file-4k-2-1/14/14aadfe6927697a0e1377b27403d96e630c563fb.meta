@@ -1,0 +1,12 @@
+{
+    "repo": "librawstor",
+    "name": "perftest--without-liburing-file-4k-2-1",
+    "path": "librawstor/perftest--without-liburing-file-4k-2-1",
+    "branch": "refs/heads/rawlogstore/04b-snapshots-compaction",
+    "commit": "14aadfe6927697a0e1377b27403d96e630c563fb",
+    "date": "2026-12-21T11:55:42+00:00",
+    "data": {
+        "txt": "14aadfe6927697a0e1377b27403d96e630c563fb.txt",
+        "json": "14aadfe6927697a0e1377b27403d96e630c563fb.json"
+    }
+}
