@@ -1,0 +1,12 @@
+{
+    "repo": "librawstor",
+    "name": "perftest-file-4k-1-1",
+    "path": "librawstor/perftest-file-4k-1-1",
+    "branch": "refs/heads/rawlogstore/02-primitives",
+    "commit": "478f8d02408f57a8abb8d2de57031a5ca50d0652",
+    "date": "2026-12-23T17:37:38+00:00",
+    "data": {
+        "txt": "478f8d02408f57a8abb8d2de57031a5ca50d0652.txt",
+        "json": "478f8d02408f57a8abb8d2de57031a5ca50d0652.json"
+    }
+}
