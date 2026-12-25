@@ -1,0 +1,12 @@
+{
+    "repo": "librawstor",
+    "name": "perftest--without-liburing-file-4k-1-1",
+    "path": "librawstor/perftest--without-liburing-file-4k-1-1",
+    "branch": "refs/heads/perf/chunk-rr-reads",
+    "commit": "7cd1bad2b5b6251d17c556b0c030670bb4aa55d3",
+    "date": "2026-12-25T07:24:32+00:00",
+    "data": {
+        "txt": "7cd1bad2b5b6251d17c556b0c030670bb4aa55d3.txt",
+        "json": "7cd1bad2b5b6251d17c556b0c030670bb4aa55d3.json"
+    }
+}
