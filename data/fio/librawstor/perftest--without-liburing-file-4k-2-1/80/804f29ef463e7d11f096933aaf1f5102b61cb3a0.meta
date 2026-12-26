@@ -1,0 +1,12 @@
+{
+    "repo": "librawstor",
+    "name": "perftest--without-liburing-file-4k-2-1",
+    "path": "librawstor/perftest--without-liburing-file-4k-2-1",
+    "branch": "refs/heads/perf/ring-geometry",
+    "commit": "804f29ef463e7d11f096933aaf1f5102b61cb3a0",
+    "date": "2026-12-26T20:51:55+00:00",
+    "data": {
+        "txt": "804f29ef463e7d11f096933aaf1f5102b61cb3a0.txt",
+        "json": "804f29ef463e7d11f096933aaf1f5102b61cb3a0.json"
+    }
+}
