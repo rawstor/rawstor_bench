@@ -1,0 +1,12 @@
+{
+    "repo": "librawstor",
+    "name": "perftest-file-4k-1-1",
+    "path": "librawstor/perftest-file-4k-1-1",
+    "branch": "refs/heads/perf/streaming-read-recv",
+    "commit": "3431b823c253055f3ed35dd840ae9cc7f157f66f",
+    "date": "2026-12-26T22:51:06+00:00",
+    "data": {
+        "txt": "3431b823c253055f3ed35dd840ae9cc7f157f66f.txt",
+        "json": "3431b823c253055f3ed35dd840ae9cc7f157f66f.json"
+    }
+}
