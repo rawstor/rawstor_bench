@@ -1,0 +1,12 @@
+{
+    "repo": "librawstor",
+    "name": "perftest-file-4k-1-1",
+    "path": "librawstor/perftest-file-4k-1-1",
+    "branch": "refs/heads/fix/placement-policy-in-meta",
+    "commit": "c03b159b2f6d1884ada5fdc897f6f979b26888a8",
+    "date": "2026-12-26T16:08:33+00:00",
+    "data": {
+        "txt": "c03b159b2f6d1884ada5fdc897f6f979b26888a8.txt",
+        "json": "c03b159b2f6d1884ada5fdc897f6f979b26888a8.json"
+    }
+}
