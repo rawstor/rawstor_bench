@@ -1,0 +1,12 @@
+{
+    "repo": "librawstor",
+    "name": "perftest-file-4k-1-1",
+    "path": "librawstor/perftest-file-4k-1-1",
+    "branch": "refs/heads/worktree-test-port-isolation",
+    "commit": "40fc27e4beceeb3cb1d0a2f9dcd629e753de15e4",
+    "date": "2026-12-27T22:31:40+00:00",
+    "data": {
+        "txt": "40fc27e4beceeb3cb1d0a2f9dcd629e753de15e4.txt",
+        "json": "40fc27e4beceeb3cb1d0a2f9dcd629e753de15e4.json"
+    }
+}
