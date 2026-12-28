@@ -1,0 +1,53 @@
+
+randread: (groupid=0, jobs=1): err= 0: pid=18518: Mon Dec 28 00:30:13 2026
+  read: IOPS=42.7k, BW=167MiB/s (175MB/s)(1667MiB/10001msec)
+    slat (nsec): min=501, max=38935, avg=1535.77, stdev=879.34
+    clat (usec): min=15, max=484, avg=45.10, stdev=14.23
+     lat (usec): min=16, max=487, avg=46.64, stdev=13.92
+    clat percentiles (usec):
+     |  1.00th=[   18],  5.00th=[   19], 10.00th=[   19], 20.00th=[   25],
+     | 30.00th=[   49], 40.00th=[   50], 50.00th=[   51], 60.00th=[   51],
+     | 70.00th=[   52], 80.00th=[   53], 90.00th=[   57], 95.00th=[   62],
+     | 99.00th=[   70], 99.50th=[   76], 99.90th=[   88], 99.95th=[   96],
+     | 99.99th=[  145]
+   bw (  KiB/s): min=147408, max=196080, per=100.00%, avg=170799.50, stdev=16007.27, samples=20
+   iops        : min=36852, max=49018, avg=42699.65, stdev=4001.69, samples=20
+  lat (usec)   : 20=13.50%, 50=28.58%, 100=57.87%, 250=0.04%, 500=0.01%
+  cpu          : usr=23.54%, sys=34.77%, ctx=181775, majf=0, minf=36
+  IO depths    : 1=0.0%, 2=100.0%, 4=0.0%, 8=0.0%, 16=0.0%, 32=0.0%, >=64=0.0%
+     submit    : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
+     complete  : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
+     issued rwts: total=426795,0,0,0 short=0,0,0,0 dropped=0,0,0,0
+     latency   : target=0, window=0, percentile=100.00%, depth=2
+randwrite: (groupid=1, jobs=1): err= 0: pid=18525: Mon Dec 28 00:30:13 2026
+  write: IOPS=7224, BW=28.2MiB/s (29.6MB/s)(282MiB/10001msec); 0 zone resets
+    slat (nsec): min=806, max=87620, avg=5557.42, stdev=3814.33
+    clat (usec): min=132, max=2538, avg=270.58, stdev=67.14
+     lat (usec): min=136, max=2545, avg=276.14, stdev=66.83
+    clat percentiles (usec):
+     |  1.00th=[  182],  5.00th=[  198], 10.00th=[  206], 20.00th=[  221],
+     | 30.00th=[  231], 40.00th=[  243], 50.00th=[  255], 60.00th=[  269],
+     | 70.00th=[  289], 80.00th=[  318], 90.00th=[  355], 95.00th=[  388],
+     | 99.00th=[  490], 99.50th=[  545], 99.90th=[  668], 99.95th=[  775],
+     | 99.99th=[ 1287]
+   bw (  KiB/s): min=24520, max=30056, per=100.00%, avg=28910.45, stdev=1235.77, samples=20
+   iops        : min= 6130, max= 7514, avg=7227.50, stdev=308.88, samples=20
+  lat (usec)   : 250=46.88%, 500=52.24%, 750=0.82%, 1000=0.03%
+  lat (msec)   : 2=0.02%, 4=0.01%
+  cpu          : usr=10.87%, sys=7.88%, ctx=64381, majf=0, minf=36
+  IO depths    : 1=0.0%, 2=100.0%, 4=0.0%, 8=0.0%, 16=0.0%, 32=0.0%, >=64=0.0%
+     submit    : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
+     complete  : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
+     issued rwts: total=0,72248,0,0 short=0,0,0,0 dropped=0,0,0,0
+     latency   : target=0, window=0, percentile=100.00%, depth=2
+
+Run status group 0 (all jobs):
+   READ: bw=167MiB/s (175MB/s), 167MiB/s-167MiB/s (175MB/s-175MB/s), io=1667MiB (1748MB), run=10001-10001msec
+
+Run status group 1 (all jobs):
+  WRITE: bw=28.2MiB/s (29.6MB/s), 28.2MiB/s-28.2MiB/s (29.6MB/s-29.6MB/s), io=282MiB (296MB), run=10001-10001msec
+
+Disk stats (read/write):
+    dm-0: ios=0/447615, sectors=0/3580920, merge=0/0, ticks=0/28335, in_queue=28335, util=35.27%, aggrios=0/143087, aggsectors=0/2134900, aggrmerge=0/123775, aggrticks=0/4735, aggrin_queue=4735, aggrutil=29.29%
+  nvme0n1: ios=0/0, sectors=0/0, merge=0/0, ticks=0/0, in_queue=0, util=0.00%
+  nvme1n1: ios=0/286175, sectors=0/4269800, merge=0/247550, ticks=0/9470, in_queue=9470, util=29.29%
