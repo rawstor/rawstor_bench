@@ -1,0 +1,12 @@
+{
+    "repo": "librawstor",
+    "name": "perftest-file-4k-1-1",
+    "path": "librawstor/perftest-file-4k-1-1",
+    "branch": "refs/heads/worktree-fix-982-flaky-member-state",
+    "commit": "d7eeaeca8701ba6003232ef473afad4526a9d5c1",
+    "date": "2026-12-28T08:39:00+00:00",
+    "data": {
+        "txt": "d7eeaeca8701ba6003232ef473afad4526a9d5c1.txt",
+        "json": "d7eeaeca8701ba6003232ef473afad4526a9d5c1.json"
+    }
+}
