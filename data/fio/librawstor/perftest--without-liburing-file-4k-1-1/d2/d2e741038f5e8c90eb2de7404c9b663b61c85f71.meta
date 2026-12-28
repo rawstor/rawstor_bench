@@ -1,0 +1,12 @@
+{
+    "repo": "librawstor",
+    "name": "perftest--without-liburing-file-4k-1-1",
+    "path": "librawstor/perftest--without-liburing-file-4k-1-1",
+    "branch": "refs/heads/perf/ost-xxh3-dedup-inline-iov",
+    "commit": "d2e741038f5e8c90eb2de7404c9b663b61c85f71",
+    "date": "2026-12-28T19:54:53+00:00",
+    "data": {
+        "txt": "d2e741038f5e8c90eb2de7404c9b663b61c85f71.txt",
+        "json": "d2e741038f5e8c90eb2de7404c9b663b61c85f71.json"
+    }
+}
